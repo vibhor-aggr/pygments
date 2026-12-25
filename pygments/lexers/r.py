@@ -124,6 +124,8 @@ class SLexer(RegexLexer):
             include('comments'),
             # whitespaces
             (r'\s+', Whitespace),
+            # raw strings (R 4.0): r"(...)", R'[...]', r"--{...}--" and so on
+            (r'(?s)[rR]([\'"])(-*)(?:\(.*?\)|\[.*?\]|\{.*?\})\2\1', String),
             (r'\'', String, 'string_squote'),
             (r'\"', String, 'string_dquote'),
             include('builtin_symbols'),

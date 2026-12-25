@@ -1,0 +1,34 @@
+---input---
+path <- r"(C:\dir\"quoted")"
+y <- R'[a ] b]'
+z <- r"--{x}" y}--"
+r("not raw")
+
+---tokens---
+'path'        Name
+' '           Text.Whitespace
+'<-'          Operator
+' '           Text.Whitespace
+'r"(C:\\dir\\"quoted")"' Literal.String
+'\n'          Text.Whitespace
+
+'y'           Name
+' '           Text.Whitespace
+'<-'          Operator
+' '           Text.Whitespace
+"R'[a ] b]'"  Literal.String
+'\n'          Text.Whitespace
+
+'z'           Name
+' '           Text.Whitespace
+'<-'          Operator
+' '           Text.Whitespace
+'r"--{x}" y}--"' Literal.String
+'\n'          Text.Whitespace
+
+'r'           Name.Function.Call
+'('           Punctuation
+'"'           Literal.String
+'not raw"'    Literal.String
+')'           Punctuation
+'\n'          Text.Whitespace

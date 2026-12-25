@@ -8,6 +8,7 @@ DATA = {
     '2a91c9ef5d1ebefe': '!!&&--<?||',
     '38e77bf74ae35ece': "''",
     '402d1fee63e71bd5': '\\\\',
+    '4248850032404d6a': 'RRrr',
     '4ee3442ff589aa73': '(),,;;[[]]',
     '5d60e6139c3acb2b': None,
     '7230b012e7e35e61': 'bbefiinnrsww',
