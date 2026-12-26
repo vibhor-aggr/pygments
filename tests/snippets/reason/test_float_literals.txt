@@ -1,0 +1,35 @@
+---input---
+let a = 1.5;
+let b = 0x1.8p3;
+let c = 42;
+
+---tokens---
+'let'         Keyword
+' '           Text
+'a'           Name
+' '           Text
+'='           Operator.Word
+' '           Text
+'1.5'         Literal.Number.Float
+';'           Operator.Word
+'\n'          Text
+
+'let'         Keyword
+' '           Text
+'b'           Name
+' '           Text
+'='           Operator.Word
+' '           Text
+'0x1.8p3'     Literal.Number.Float
+';'           Operator.Word
+'\n'          Text
+
+'let'         Keyword
+' '           Text
+'c'           Name
+' '           Text
+'='           Operator.Word
+' '           Text
+'42'          Literal.Number.Integer
+';'           Operator.Word
+'\n'          Text

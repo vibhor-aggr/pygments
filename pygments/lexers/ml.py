@@ -411,7 +411,11 @@ class OcamlLexer(RegexLexer):
 
             (r"[^\W\d][\w']*", Name),
 
-            (r'-?\d[\d_]*(\.[\d_]*)?([eE][+\-]?\d[\d_]*)', Number.Float),
+            (r'0[xX][\da-fA-F][\da-fA-F_]*'
+             r'(\.[\da-fA-F_]*([pP][+\-]?\d[\d_]*)?|[pP][+\-]?\d[\d_]*)',
+             Number.Float),
+            (r'-?\d[\d_]*(\.[\d_]*([eE][+\-]?\d[\d_]*)?|[eE][+\-]?\d[\d_]*)',
+             Number.Float),
             (r'0[xX][\da-fA-F][\da-fA-F_]*', Number.Hex),
             (r'0[oO][0-7][0-7_]*', Number.Oct),
             (r'0[bB][01][01_]*', Number.Bin),
@@ -828,7 +832,11 @@ class ReasonLexer(RegexLexer):
 
             (r"[^\W\d][\w']*", Name),
 
-            (r'-?\d[\d_]*(\.[\d_]*)?([eE][+\-]?\d[\d_]*)', Number.Float),
+            (r'0[xX][\da-fA-F][\da-fA-F_]*'
+             r'(\.[\da-fA-F_]*([pP][+\-]?\d[\d_]*)?|[pP][+\-]?\d[\d_]*)',
+             Number.Float),
+            (r'-?\d[\d_]*(\.[\d_]*([eE][+\-]?\d[\d_]*)?|[eE][+\-]?\d[\d_]*)',
+             Number.Float),
             (r'0[xX][\da-fA-F][\da-fA-F_]*', Number.Hex),
             (r'0[oO][0-7][0-7_]*', Number.Oct),
             (r'0[bB][01][01_]*', Number.Bin),

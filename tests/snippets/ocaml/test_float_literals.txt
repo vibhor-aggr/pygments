@@ -1,0 +1,82 @@
+---input---
+let a = 1.5
+let b = 2.
+let c = 1_000.25e-3
+let d = 1e3
+let e = 0x1p-3
+let f = 0x1.8p3
+let g = 0xFF
+let h = 42
+
+---tokens---
+'let'         Keyword
+' '           Text
+'a'           Name
+' '           Text
+'='           Operator
+' '           Text
+'1.5'         Literal.Number.Float
+'\n'          Text
+
+'let'         Keyword
+' '           Text
+'b'           Name
+' '           Text
+'='           Operator
+' '           Text
+'2.'          Literal.Number.Float
+'\n'          Text
+
+'let'         Keyword
+' '           Text
+'c'           Name
+' '           Text
+'='           Operator
+' '           Text
+'1_000.25e-3' Literal.Number.Float
+'\n'          Text
+
+'let'         Keyword
+' '           Text
+'d'           Name
+' '           Text
+'='           Operator
+' '           Text
+'1e3'         Literal.Number.Float
+'\n'          Text
+
+'let'         Keyword
+' '           Text
+'e'           Name
+' '           Text
+'='           Operator
+' '           Text
+'0x1p-3'      Literal.Number.Float
+'\n'          Text
+
+'let'         Keyword
+' '           Text
+'f'           Name
+' '           Text
+'='           Operator
+' '           Text
+'0x1.8p3'     Literal.Number.Float
+'\n'          Text
+
+'let'         Keyword
+' '           Text
+'g'           Name
+' '           Text
+'='           Operator
+' '           Text
+'0xFF'        Literal.Number.Hex
+'\n'          Text
+
+'let'         Keyword
+' '           Text
+'h'           Name
+' '           Text
+'='           Operator
+' '           Text
+'42'          Literal.Number.Integer
+'\n'          Text
